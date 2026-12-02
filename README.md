@@ -71,3 +71,9 @@ Stack: Kotlin, Jetpack Compose + Material 3, MediaCodec / MediaMuxer, AndroidX B
 - The labels of the generic configuration fields in the Settings tab are translated into Polish and English only; other languages show English.
 
 More technical notes, the UX backlog and live-test history are in [`docs/DEVELOPMENT_NOTES.md`](docs/DEVELOPMENT_NOTES.md).
+
+## License
+
+XVR eye is free software under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). You may use, study, modify and share it, but any
+version you distribute, or offer to users over a network, must be released under the same license with its complete source code. It cannot be
+incorporated into closed-source projects.
